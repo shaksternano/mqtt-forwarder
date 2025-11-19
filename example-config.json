@@ -1,0 +1,17 @@
+{
+    "receive": {
+        "url": "mqtt://127.0.0.1:1883",
+        "username": "user",
+        "password": "password"
+    },
+    "send": {
+        "url": "wss://mqtt.example.com",
+        "username": "user",
+        "password": "password"
+    },
+    "topics": {
+        "topic/receive/1": "topic/send/1",
+        "topic/receive/2": "topic/send/2"
+    },
+    "debug": false
+}
